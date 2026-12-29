@@ -3,7 +3,7 @@ import pygame
 from os import listdir
 from os.path import isfile, join
 from game import Game
-from titledLevel import Level
+from level import Level
 from player import Player
 from item import Item
 from font import Font
@@ -46,8 +46,7 @@ def main(screen):
     player.loadSprite(path, 32, 32, True)
     player.loop(FPS)
 
-    level = Level(level_0, HEIGHT, WIDTH)
-
+    level = Level( HEIGHT, WIDTH)
     path = join("assets", "Menu", "Text", "Text (White) (8x10).png")
     whiteFont = Font(path)
 
